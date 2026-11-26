@@ -1,0 +1,36 @@
+# IDE settings
+.idea/
+.vs/
+
+# CMake build directories and generated files
+/out/
+/build/
+/build-*/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# Local files
+.env
+.env.*
+!.env.example
+*.user
+*.log
